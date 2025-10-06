@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AppViewModel</string>
+    <string name="edt_email">Digite seu Email:</string>
+    <string name="edt_senha">Digite sua Senha:</string>
+</resources>
